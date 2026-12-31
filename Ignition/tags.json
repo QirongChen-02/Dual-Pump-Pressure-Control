@@ -1,0 +1,1278 @@
+{
+  "name": "",
+  "tagType": "Provider",
+  "tags": [
+    {
+      "dataType": "Float4",
+      "name": "Lag_Start_Speed_SP",
+      "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]Lag_Start_Speed_SP",
+      "opcServer": "Ignition OPC UA Server",
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Boolean",
+      "name": "P02_Available",
+      "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]P02_Available",
+      "opcServer": "Ignition OPC UA Server",
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Float4",
+      "name": "Lag_Stop_Speed_SP",
+      "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]Lag_Stop_Speed_SP",
+      "opcServer": "Ignition OPC UA Server",
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Boolean",
+      "name": "ALM_Tank_Level",
+      "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]ALM_Tank_Level",
+      "opcServer": "Ignition OPC UA Server",
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Float4",
+      "name": "Lag_Start_Pressure_SP",
+      "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]Lag_Start_Pressure_SP",
+      "opcServer": "Ignition OPC UA Server",
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Boolean",
+      "name": "Mode_Off",
+      "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]Mode_Off",
+      "opcServer": "Ignition OPC UA Server",
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Boolean",
+      "name": "P01_VFD_Ready_FB",
+      "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]P01_VFD_Ready_FB",
+      "opcServer": "Ignition OPC UA Server",
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Boolean",
+      "name": "P02_VFD_Run_CMD",
+      "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]P02_VFD_Run_CMD",
+      "opcServer": "Ignition OPC UA Server",
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Boolean",
+      "name": "HMI_P02_Stop",
+      "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]HMI_P02_Stop",
+      "opcServer": "Ignition OPC UA Server",
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Float4",
+      "name": "P02_Speed_Target",
+      "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]P02_Speed_Target",
+      "opcServer": "Ignition OPC UA Server",
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Float4",
+      "name": "PID_Speed_Ref",
+      "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]PID_Speed_Ref",
+      "opcServer": "Ignition OPC UA Server",
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Boolean",
+      "name": "Alarm_Active",
+      "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]Alarm_Active",
+      "opcServer": "Ignition OPC UA Server",
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Boolean",
+      "name": "Pressure_Signal_Healthy",
+      "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]Pressure_Signal_Healthy",
+      "opcServer": "Ignition OPC UA Server",
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Boolean",
+      "name": "P02_Trip",
+      "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]P02_Trip",
+      "opcServer": "Ignition OPC UA Server",
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Boolean",
+      "name": "EStop_Healthy",
+      "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]EStop_Healthy",
+      "opcServer": "Ignition OPC UA Server",
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Boolean",
+      "name": "Tank_Level_Healthy",
+      "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]Tank_Level_Healthy",
+      "opcServer": "Ignition OPC UA Server",
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Boolean",
+      "name": "P02_Run_Req",
+      "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]P02_Run_Req",
+      "opcServer": "Ignition OPC UA Server",
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Boolean",
+      "name": "P01_Auto_Req",
+      "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]P01_Auto_Req",
+      "opcServer": "Ignition OPC UA Server",
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Boolean",
+      "name": "P01_Run_FB",
+      "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]P01_Run_FB",
+      "opcServer": "Ignition OPC UA Server",
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Float4",
+      "name": "Pressure_H_SP",
+      "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]Pressure_H_SP",
+      "opcServer": "Ignition OPC UA Server",
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Boolean",
+      "name": "HMI_Auto_Stop_PB",
+      "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]HMI_Auto_Stop_PB",
+      "opcServer": "Ignition OPC UA Server",
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Boolean",
+      "name": "System_Trip",
+      "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]System_Trip",
+      "opcServer": "Ignition OPC UA Server",
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Boolean",
+      "name": "P01_Trip",
+      "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]P01_Trip",
+      "opcServer": "Ignition OPC UA Server",
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Boolean",
+      "name": "P02_Run_CMD",
+      "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]P02_Run_CMD",
+      "opcServer": "Ignition OPC UA Server",
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "name": "P02_Start_FB_TMR",
+      "tagType": "Folder",
+      "tags": [
+        {
+          "dataType": "Boolean",
+          "name": "TT",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]P02_Start_FB_TMR.TT",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        },
+        {
+          "dataType": "Boolean",
+          "name": "EN",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]P02_Start_FB_TMR.EN",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        },
+        {
+          "dataType": "Int4",
+          "name": "PRE",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]P02_Start_FB_TMR.PRE",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        },
+        {
+          "dataType": "Int4",
+          "name": "Control",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]P02_Start_FB_TMR.Control",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        },
+        {
+          "dataType": "Boolean",
+          "name": "DN",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]P02_Start_FB_TMR.DN",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        },
+        {
+          "dataType": "Int4",
+          "name": "ACC",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]P02_Start_FB_TMR.ACC",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        }
+      ]
+    },
+    {
+      "dataType": "Boolean",
+      "name": "HMI_Auto_Start_PB",
+      "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]HMI_Auto_Start_PB",
+      "opcServer": "Ignition OPC UA Server",
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Boolean",
+      "name": "P01_VFD_Run_CMD",
+      "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]P01_VFD_Run_CMD",
+      "opcServer": "Ignition OPC UA Server",
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Boolean",
+      "name": "Mode_Manual",
+      "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]Mode_Manual",
+      "opcServer": "Ignition OPC UA Server",
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Boolean",
+      "name": "Auto_System_Enable",
+      "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]Auto_System_Enable",
+      "opcServer": "Ignition OPC UA Server",
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Boolean",
+      "name": "P02_Manual_Req",
+      "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]P02_Manual_Req",
+      "opcServer": "Ignition OPC UA Server",
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Boolean",
+      "name": "P01_Run_Req",
+      "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]P01_Run_Req",
+      "opcServer": "Ignition OPC UA Server",
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Boolean",
+      "name": "ALM_P02",
+      "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]ALM_P02",
+      "opcServer": "Ignition OPC UA Server",
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Boolean",
+      "name": "ALM_Pressure_H",
+      "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]ALM_Pressure_H",
+      "opcServer": "Ignition OPC UA Server",
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "name": "P01_Start_FB_TMR",
+      "tagType": "Folder",
+      "tags": [
+        {
+          "dataType": "Int4",
+          "name": "PRE",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]P01_Start_FB_TMR.PRE",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        },
+        {
+          "dataType": "Boolean",
+          "name": "EN",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]P01_Start_FB_TMR.EN",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        },
+        {
+          "dataType": "Int4",
+          "name": "Control",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]P01_Start_FB_TMR.Control",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        },
+        {
+          "dataType": "Boolean",
+          "name": "TT",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]P01_Start_FB_TMR.TT",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        },
+        {
+          "dataType": "Boolean",
+          "name": "DN",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]P01_Start_FB_TMR.DN",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        },
+        {
+          "dataType": "Int4",
+          "name": "ACC",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]P01_Start_FB_TMR.ACC",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        }
+      ]
+    },
+    {
+      "dataType": "Float4",
+      "name": "HMI_P02_Speed_SP",
+      "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]HMI_P02_Speed_SP",
+      "opcServer": "Ignition OPC UA Server",
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Boolean",
+      "name": "P01_Available",
+      "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]P01_Available",
+      "opcServer": "Ignition OPC UA Server",
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Boolean",
+      "name": "HMI_Fault_Reset",
+      "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]HMI_Fault_Reset",
+      "opcServer": "Ignition OPC UA Server",
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Boolean",
+      "name": "P01_Run_CMD",
+      "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]P01_Run_CMD",
+      "opcServer": "Ignition OPC UA Server",
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Float4",
+      "name": "Lag_Stop_Pressure_SP",
+      "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]Lag_Stop_Pressure_SP",
+      "opcServer": "Ignition OPC UA Server",
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Boolean",
+      "name": "P01_Fail_To_Start",
+      "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]P01_Fail_To_Start",
+      "opcServer": "Ignition OPC UA Server",
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Float4",
+      "name": "PT101_Raw_mA",
+      "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]PT101_Raw_mA",
+      "opcServer": "Ignition OPC UA Server",
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "name": "Lag_Start_TMR",
+      "tagType": "Folder",
+      "tags": [
+        {
+          "dataType": "Int4",
+          "name": "ACC",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]Lag_Start_TMR.ACC",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        },
+        {
+          "dataType": "Int4",
+          "name": "PRE",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]Lag_Start_TMR.PRE",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        },
+        {
+          "dataType": "Boolean",
+          "name": "TT",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]Lag_Start_TMR.TT",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        },
+        {
+          "dataType": "Boolean",
+          "name": "DN",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]Lag_Start_TMR.DN",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        },
+        {
+          "dataType": "Boolean",
+          "name": "EN",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]Lag_Start_TMR.EN",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        },
+        {
+          "dataType": "Int4",
+          "name": "Control",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]Lag_Start_TMR.Control",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        }
+      ]
+    },
+    {
+      "dataType": "Boolean",
+      "name": "P01_Manual_Req",
+      "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]P01_Manual_Req",
+      "opcServer": "Ignition OPC UA Server",
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Float4",
+      "name": "Pressure_PV",
+      "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]Pressure_PV",
+      "opcServer": "Ignition OPC UA Server",
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Boolean",
+      "name": "HMI_P01_Start",
+      "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]HMI_P01_Start",
+      "opcServer": "Ignition OPC UA Server",
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Boolean",
+      "name": "PID_Pump_Running",
+      "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]PID_Pump_Running",
+      "opcServer": "Ignition OPC UA Server",
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "name": "_types_",
+      "tagType": "Folder"
+    },
+    {
+      "dataType": "Boolean",
+      "name": "HMI_P01_Stop",
+      "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]HMI_P01_Stop",
+      "opcServer": "Ignition OPC UA Server",
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Float4",
+      "name": "P02_VFD_Speed_Ref",
+      "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]P02_VFD_Speed_Ref",
+      "opcServer": "Ignition OPC UA Server",
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Float4",
+      "name": "PID_Manual_Output_SP",
+      "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]PID_Manual_Output_SP",
+      "opcServer": "Ignition OPC UA Server",
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Float4",
+      "name": "HMI_P01_Speed_SP",
+      "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]HMI_P01_Speed_SP",
+      "opcServer": "Ignition OPC UA Server",
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Boolean",
+      "name": "P02_Auto_Req",
+      "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]P02_Auto_Req",
+      "opcServer": "Ignition OPC UA Server",
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Boolean",
+      "name": "P02_VFD_Ready_FB",
+      "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]P02_VFD_Ready_FB",
+      "opcServer": "Ignition OPC UA Server",
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Float4",
+      "name": "Pressure_SP",
+      "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]Pressure_SP",
+      "opcServer": "Ignition OPC UA Server",
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Boolean",
+      "name": "Mode_Auto",
+      "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]Mode_Auto",
+      "opcServer": "Ignition OPC UA Server",
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Float4",
+      "name": "P01_VFD_Speed_Ref",
+      "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]P01_VFD_Speed_Ref",
+      "opcServer": "Ignition OPC UA Server",
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Float4",
+      "name": "P01_Speed_Target",
+      "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]P01_Speed_Target",
+      "opcServer": "Ignition OPC UA Server",
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "name": "Lag_Stop_TMR",
+      "tagType": "Folder",
+      "tags": [
+        {
+          "dataType": "Boolean",
+          "name": "DN",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]Lag_Stop_TMR.DN",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        },
+        {
+          "dataType": "Int4",
+          "name": "PRE",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]Lag_Stop_TMR.PRE",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        },
+        {
+          "dataType": "Boolean",
+          "name": "TT",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]Lag_Stop_TMR.TT",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        },
+        {
+          "dataType": "Int4",
+          "name": "ACC",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]Lag_Stop_TMR.ACC",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        },
+        {
+          "dataType": "Int4",
+          "name": "Control",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]Lag_Stop_TMR.Control",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        },
+        {
+          "dataType": "Boolean",
+          "name": "EN",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]Lag_Stop_TMR.EN",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        }
+      ]
+    },
+    {
+      "name": "PIC101",
+      "tagType": "Folder",
+      "tags": [
+        {
+          "dataType": "Boolean",
+          "name": "INI",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]PIC101.INI",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        },
+        {
+          "dataType": "Float4",
+          "name": "MAXCV",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]PIC101.MAXCV",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        },
+        {
+          "dataType": "Float4",
+          "name": "TIE",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]PIC101.TIE",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        },
+        {
+          "name": "DATA",
+          "tagType": "Folder",
+          "tags": [
+            {
+              "dataType": "Float4",
+              "name": "DATA_11_",
+              "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]PIC101.DATA[11]",
+              "opcServer": "Ignition OPC UA Server",
+              "tagType": "AtomicTag",
+              "valueSource": "opc"
+            },
+            {
+              "dataType": "Float4",
+              "name": "DATA_1_",
+              "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]PIC101.DATA[1]",
+              "opcServer": "Ignition OPC UA Server",
+              "tagType": "AtomicTag",
+              "valueSource": "opc"
+            },
+            {
+              "dataType": "Float4",
+              "name": "DATA_5_",
+              "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]PIC101.DATA[5]",
+              "opcServer": "Ignition OPC UA Server",
+              "tagType": "AtomicTag",
+              "valueSource": "opc"
+            },
+            {
+              "dataType": "Float4",
+              "name": "DATA_12_",
+              "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]PIC101.DATA[12]",
+              "opcServer": "Ignition OPC UA Server",
+              "tagType": "AtomicTag",
+              "valueSource": "opc"
+            },
+            {
+              "dataType": "Float4",
+              "name": "DATA_7_",
+              "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]PIC101.DATA[7]",
+              "opcServer": "Ignition OPC UA Server",
+              "tagType": "AtomicTag",
+              "valueSource": "opc"
+            },
+            {
+              "dataType": "Float4",
+              "name": "DATA_9_",
+              "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]PIC101.DATA[9]",
+              "opcServer": "Ignition OPC UA Server",
+              "tagType": "AtomicTag",
+              "valueSource": "opc"
+            },
+            {
+              "dataType": "Float4",
+              "name": "DATA_16_",
+              "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]PIC101.DATA[16]",
+              "opcServer": "Ignition OPC UA Server",
+              "tagType": "AtomicTag",
+              "valueSource": "opc"
+            },
+            {
+              "dataType": "Float4",
+              "name": "DATA_2_",
+              "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]PIC101.DATA[2]",
+              "opcServer": "Ignition OPC UA Server",
+              "tagType": "AtomicTag",
+              "valueSource": "opc"
+            },
+            {
+              "dataType": "Float4",
+              "name": "DATA_10_",
+              "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]PIC101.DATA[10]",
+              "opcServer": "Ignition OPC UA Server",
+              "tagType": "AtomicTag",
+              "valueSource": "opc"
+            },
+            {
+              "dataType": "Float4",
+              "name": "DATA_0_",
+              "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]PIC101.DATA[0]",
+              "opcServer": "Ignition OPC UA Server",
+              "tagType": "AtomicTag",
+              "valueSource": "opc"
+            },
+            {
+              "dataType": "Float4",
+              "name": "DATA_8_",
+              "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]PIC101.DATA[8]",
+              "opcServer": "Ignition OPC UA Server",
+              "tagType": "AtomicTag",
+              "valueSource": "opc"
+            },
+            {
+              "dataType": "Float4",
+              "name": "DATA_15_",
+              "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]PIC101.DATA[15]",
+              "opcServer": "Ignition OPC UA Server",
+              "tagType": "AtomicTag",
+              "valueSource": "opc"
+            },
+            {
+              "dataType": "Float4",
+              "name": "DATA_3_",
+              "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]PIC101.DATA[3]",
+              "opcServer": "Ignition OPC UA Server",
+              "tagType": "AtomicTag",
+              "valueSource": "opc"
+            },
+            {
+              "dataType": "Float4",
+              "name": "DATA_14_",
+              "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]PIC101.DATA[14]",
+              "opcServer": "Ignition OPC UA Server",
+              "tagType": "AtomicTag",
+              "valueSource": "opc"
+            },
+            {
+              "dataType": "Float4",
+              "name": "DATA_13_",
+              "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]PIC101.DATA[13]",
+              "opcServer": "Ignition OPC UA Server",
+              "tagType": "AtomicTag",
+              "valueSource": "opc"
+            },
+            {
+              "dataType": "Float4",
+              "name": "DATA_6_",
+              "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]PIC101.DATA[6]",
+              "opcServer": "Ignition OPC UA Server",
+              "tagType": "AtomicTag",
+              "valueSource": "opc"
+            },
+            {
+              "dataType": "Float4",
+              "name": "DATA_4_",
+              "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]PIC101.DATA[4]",
+              "opcServer": "Ignition OPC UA Server",
+              "tagType": "AtomicTag",
+              "valueSource": "opc"
+            }
+          ]
+        },
+        {
+          "dataType": "Float4",
+          "name": "SO",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]PIC101.SO",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        },
+        {
+          "dataType": "Boolean",
+          "name": "OLL",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]PIC101.OLL",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        },
+        {
+          "dataType": "Boolean",
+          "name": "PVT",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]PIC101.PVT",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        },
+        {
+          "dataType": "Boolean",
+          "name": "CT",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]PIC101.CT",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        },
+        {
+          "dataType": "Boolean",
+          "name": "NDF",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]PIC101.NDF",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        },
+        {
+          "dataType": "Boolean",
+          "name": "PE",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]PIC101.PE",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        },
+        {
+          "dataType": "Float4",
+          "name": "PVDB",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]PIC101.PVDB",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        },
+        {
+          "dataType": "Boolean",
+          "name": "PVHA",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]PIC101.PVHA",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        },
+        {
+          "dataType": "Boolean",
+          "name": "SWM",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]PIC101.SWM",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        },
+        {
+          "dataType": "Boolean",
+          "name": "EWD",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]PIC101.EWD",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        },
+        {
+          "dataType": "Float4",
+          "name": "PVH",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]PIC101.PVH",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        },
+        {
+          "dataType": "Float4",
+          "name": "MAXO",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]PIC101.MAXO",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        },
+        {
+          "dataType": "Float4",
+          "name": "PVL",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]PIC101.PVL",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        },
+        {
+          "dataType": "Boolean",
+          "name": "OLH",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]PIC101.OLH",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        },
+        {
+          "dataType": "Float4",
+          "name": "UPD",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]PIC101.UPD",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        },
+        {
+          "dataType": "Float4",
+          "name": "OUT",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]PIC101.OUT",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        },
+        {
+          "dataType": "Boolean",
+          "name": "SPOR",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]PIC101.SPOR",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        },
+        {
+          "dataType": "Float4",
+          "name": "PV",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]PIC101.PV",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        },
+        {
+          "dataType": "Float4",
+          "name": "MINTIE",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]PIC101.MINTIE",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        },
+        {
+          "dataType": "Boolean",
+          "name": "PVLA",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]PIC101.PVLA",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        },
+        {
+          "dataType": "Float4",
+          "name": "ERR",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]PIC101.ERR",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        },
+        {
+          "dataType": "Boolean",
+          "name": "EN",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]PIC101.EN",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        },
+        {
+          "dataType": "Float4",
+          "name": "MINCV",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]PIC101.MINCV",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        },
+        {
+          "dataType": "Boolean",
+          "name": "DOE",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]PIC101.DOE",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        },
+        {
+          "dataType": "Float4",
+          "name": "DB",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]PIC101.DB",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        },
+        {
+          "dataType": "Float4",
+          "name": "BIAS",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]PIC101.BIAS",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        },
+        {
+          "dataType": "Float4",
+          "name": "MINS",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]PIC101.MINS",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        },
+        {
+          "dataType": "Float4",
+          "name": "MINI",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]PIC101.MINI",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        },
+        {
+          "dataType": "Float4",
+          "name": "SP",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]PIC101.SP",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        },
+        {
+          "dataType": "Float4",
+          "name": "MAXTIE",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]PIC101.MAXTIE",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        },
+        {
+          "dataType": "Boolean",
+          "name": "NOZC",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]PIC101.NOZC",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        },
+        {
+          "dataType": "Float4",
+          "name": "KP",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]PIC101.KP",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        },
+        {
+          "dataType": "Float4",
+          "name": "MAXS",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]PIC101.MAXS",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        },
+        {
+          "dataType": "Boolean",
+          "name": "DVNA",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]PIC101.DVNA",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        },
+        {
+          "dataType": "Float4",
+          "name": "MAXI",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]PIC101.MAXI",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        },
+        {
+          "dataType": "Float4",
+          "name": "KI",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]PIC101.KI",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        },
+        {
+          "dataType": "Float4",
+          "name": "KD",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]PIC101.KD",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        },
+        {
+          "dataType": "Boolean",
+          "name": "DVPA",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]PIC101.DVPA",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        },
+        {
+          "dataType": "Float4",
+          "name": "DVP",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]PIC101.DVP",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        },
+        {
+          "dataType": "Boolean",
+          "name": "CA",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]PIC101.CA",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        },
+        {
+          "dataType": "Float4",
+          "name": "MINO",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]PIC101.MINO",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        },
+        {
+          "dataType": "Boolean",
+          "name": "MO",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]PIC101.MO",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        },
+        {
+          "dataType": "Int4",
+          "name": "CTL",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]PIC101.CTL",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        },
+        {
+          "dataType": "Boolean",
+          "name": "CL",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]PIC101.CL",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        },
+        {
+          "dataType": "Float4",
+          "name": "DVDB",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]PIC101.DVDB",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        },
+        {
+          "dataType": "Boolean",
+          "name": "NOBC",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]PIC101.NOBC",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        },
+        {
+          "dataType": "Float4",
+          "name": "DVN",
+          "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]PIC101.DVN",
+          "opcServer": "Ignition OPC UA Server",
+          "tagType": "AtomicTag",
+          "valueSource": "opc"
+        }
+      ]
+    },
+    {
+      "dataType": "Boolean",
+      "name": "P02_Fail_To_Start",
+      "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]P02_Fail_To_Start",
+      "opcServer": "Ignition OPC UA Server",
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Boolean",
+      "name": "ALM_EStop",
+      "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]ALM_EStop",
+      "opcServer": "Ignition OPC UA Server",
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Boolean",
+      "name": "P01_Fault_FB",
+      "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]P01_Fault_FB",
+      "opcServer": "Ignition OPC UA Server",
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Boolean",
+      "name": "HMI_P02_Start",
+      "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]HMI_P02_Start",
+      "opcServer": "Ignition OPC UA Server",
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Boolean",
+      "name": "P02_Fault_FB",
+      "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]P02_Fault_FB",
+      "opcServer": "Ignition OPC UA Server",
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Int4",
+      "name": "HMI_Mode_Select",
+      "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]HMI_Mode_Select",
+      "opcServer": "Ignition OPC UA Server",
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Boolean",
+      "name": "P02_Run_FB",
+      "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]P02_Run_FB",
+      "opcServer": "Ignition OPC UA Server",
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Boolean",
+      "name": "ALM_P01",
+      "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]ALM_P01",
+      "opcServer": "Ignition OPC UA Server",
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Boolean",
+      "name": "ALM_PT101_Fault",
+      "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]ALM_PT101_Fault",
+      "opcServer": "Ignition OPC UA Server",
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Float4",
+      "name": "Lead_Start_Pressure_SP",
+      "opcItemPath": "ns\u003d1;s\u003d[Dual_Pump_PLC]Lead_Start_Pressure_SP",
+      "opcServer": "Ignition OPC UA Server",
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    }
+  ]
+}
